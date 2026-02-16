@@ -1,0 +1,7 @@
+{
+  "name": "SoulSync AI Companion",
+  "description": "An intelligent mental wellness companion that tracks mood patterns, provides AI-driven insights, and delivers personalized spiritual or motivational guidance with natural voice synthesis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
